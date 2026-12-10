@@ -1,5 +1,5 @@
 
-# Sistema de Gestão de Biblioteca Universitária — TP1
+# Sistema de Gestão de Biblioteca Universitária 
 
 Projeto de Bloco: Desenvolvimento Back-End (Java 21) — **Trabalho realizado em dupla**.
 
